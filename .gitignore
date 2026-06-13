@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+modules.order
+Module.symvers
+.*.cmd
+
+# Compiled binaries
+lab2-ipc/myshell
+lab2-ipc/pipe
+lab2-ipc/shared_memory
+lab2-ipc/msg_thread
+lab5-filesystem/filesys
+
+# Virtual disk
+zfilesys
